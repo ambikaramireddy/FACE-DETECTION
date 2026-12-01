@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/*
+!.streamlit/config.toml
+database/*.db
+logs/app.log
+data/known_faces_images/*.jpg
+data/known_faces_images/*.png
+.DS_Store
